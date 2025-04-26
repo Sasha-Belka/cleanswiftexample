@@ -21,4 +21,7 @@ struct Info: Decodable {
 
 struct CharacterResponse: Identifiable, Decodable, Hashable {
     let id: Int
+    let name: String
+    let species: String
+    let image: String
 }

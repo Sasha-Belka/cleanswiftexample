@@ -15,13 +15,16 @@ final class FlowCoordinator: IFlowCoordinator {
 
     // Dependencies
     private weak var window: UIWindow?
+    private let mainAssembly: IMainAssembly
 
     // MARK: - Initialization
 
     init(
-        window: UIWindow
+        window: UIWindow,
+        mainAssembly: IMainAssembly = MainAssembly()
     ) {
         self.window = window
+        self.mainAssembly = mainAssembly
     }
 
     // MARK: - IFlowCoordinator
@@ -36,7 +39,7 @@ final class FlowCoordinator: IFlowCoordinator {
     // MARK: - Private
 
     private func switchToMain() {
-        let controller: UIViewController = ViewController()
+        let controller: UIViewController = mainAssembly.assemble()
         switchTo(UINavigationController(rootViewController: controller))
     }
     

@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		8BFE133B2DBCFD2C008A01D5 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8BFE133A2DBCFD2C008A01D5 /* SnapKit */; };
+		8BFE13952DBD34CD008A01D5 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 8BFE13942DBD34CD008A01D5 /* Kingfisher */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -40,6 +41,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8BFE13952DBD34CD008A01D5 /* Kingfisher in Frameworks */,
 				8BFE133B2DBCFD2C008A01D5 /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -84,6 +86,7 @@
 			name = CleanSwiftExample;
 			packageProductDependencies = (
 				8BFE133A2DBCFD2C008A01D5 /* SnapKit */,
+				8BFE13942DBD34CD008A01D5 /* Kingfisher */,
 			);
 			productName = CleanSwiftExample;
 			productReference = 8BFE12B62DBCFA56008A01D5 /* CleanSwiftExample.app */;
@@ -115,6 +118,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				8BFE13392DBCFD2C008A01D5 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				8BFE13932DBD34CD008A01D5 /* XCRemoteSwiftPackageReference "Kingfisher" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8BFE12B72DBCFA56008A01D5 /* Products */;
@@ -350,6 +354,14 @@
 				minimumVersion = 5.7.1;
 			};
 		};
+		8BFE13932DBD34CD008A01D5 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.3.2;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -357,6 +369,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 8BFE13392DBCFD2C008A01D5 /* XCRemoteSwiftPackageReference "SnapKit" */;
 			productName = SnapKit;
+		};
+		8BFE13942DBD34CD008A01D5 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BFE13932DBD34CD008A01D5 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
