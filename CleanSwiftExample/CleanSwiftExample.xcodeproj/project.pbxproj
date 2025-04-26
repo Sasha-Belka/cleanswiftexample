@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8BFE133B2DBCFD2C008A01D5 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8BFE133A2DBCFD2C008A01D5 /* SnapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8BFE12B62DBCFA56008A01D5 /* CleanSwiftExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CleanSwiftExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8BFE133B2DBCFD2C008A01D5 /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = CleanSwiftExample;
 			packageProductDependencies = (
+				8BFE133A2DBCFD2C008A01D5 /* SnapKit */,
 			);
 			productName = CleanSwiftExample;
 			productReference = 8BFE12B62DBCFA56008A01D5 /* CleanSwiftExample.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 8BFE12AD2DBCFA56008A01D5;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8BFE13392DBCFD2C008A01D5 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8BFE12B72DBCFA56008A01D5 /* Products */;
 			projectDirPath = "";
@@ -331,6 +340,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8BFE13392DBCFD2C008A01D5 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8BFE133A2DBCFD2C008A01D5 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BFE13392DBCFD2C008A01D5 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8BFE12AE2DBCFA56008A01D5 /* Project object */;
 }
