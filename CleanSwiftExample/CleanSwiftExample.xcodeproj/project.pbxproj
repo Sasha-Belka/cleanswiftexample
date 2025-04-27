@@ -7,11 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8B3ACAB32DBDFEEB0057AC33 /* BOCharacter+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3ACAB22DBDFEEB0057AC33 /* BOCharacter+CoreDataProperties.swift */; };
+		8B3ACAB42DBDFEEB0057AC33 /* BOCharacter+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3ACAB12DBDFEEB0057AC33 /* BOCharacter+CoreDataClass.swift */; };
 		8BFE133B2DBCFD2C008A01D5 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8BFE133A2DBCFD2C008A01D5 /* SnapKit */; };
 		8BFE13952DBD34CD008A01D5 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 8BFE13942DBD34CD008A01D5 /* Kingfisher */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		8B3ACAB12DBDFEEB0057AC33 /* BOCharacter+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BOCharacter+CoreDataClass.swift"; path = "CleanSwiftExample/CoreData/BOCharacter+CoreDataClass.swift"; sourceTree = "<group>"; };
+		8B3ACAB22DBDFEEB0057AC33 /* BOCharacter+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BOCharacter+CoreDataProperties.swift"; path = "CleanSwiftExample/CoreData/BOCharacter+CoreDataProperties.swift"; sourceTree = "<group>"; };
 		8BFE12B62DBCFA56008A01D5 /* CleanSwiftExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CleanSwiftExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -52,6 +56,8 @@
 		8BFE12AD2DBCFA56008A01D5 = {
 			isa = PBXGroup;
 			children = (
+				8B3ACAB12DBDFEEB0057AC33 /* BOCharacter+CoreDataClass.swift */,
+				8B3ACAB22DBDFEEB0057AC33 /* BOCharacter+CoreDataProperties.swift */,
 				8BFE12B82DBCFA56008A01D5 /* CleanSwiftExample */,
 				8BFE12B72DBCFA56008A01D5 /* Products */,
 			);
@@ -145,6 +151,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8B3ACAB32DBDFEEB0057AC33 /* BOCharacter+CoreDataProperties.swift in Sources */,
+				8B3ACAB42DBDFEEB0057AC33 /* BOCharacter+CoreDataClass.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

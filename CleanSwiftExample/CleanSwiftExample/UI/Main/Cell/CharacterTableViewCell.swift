@@ -9,6 +9,7 @@ import UIKit
 
 struct CharacterTableViewCellModel: CellModel {
     var cellClass: AnyClass = CharacterTableViewCell.self
+    let id: Int
     let title: String
     let avatarUrl: String
 }

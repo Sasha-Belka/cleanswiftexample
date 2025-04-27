@@ -9,7 +9,7 @@ import UIKit
 
 
 protocol IMainRouter {
-    func showDetailViewController(with character: CharacterResponse)
+    func showDetailViewController(with character: BOCharacter)
 }
 
 final class MainRouter: IMainRouter {
@@ -20,7 +20,7 @@ final class MainRouter: IMainRouter {
 
     // MARK: IMainRouter
 
-    func showDetailViewController(with character: CharacterResponse) {
+    func showDetailViewController(with character: BOCharacter) {
         let vc = detailAssembly.assemble(character: character)
         view?.navigationController?.pushViewController(vc, animated: true)
     }

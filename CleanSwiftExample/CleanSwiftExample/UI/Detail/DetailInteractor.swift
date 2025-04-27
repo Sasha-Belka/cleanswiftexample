@@ -17,13 +17,13 @@ final class DetailInteractor: IDetailInteractor {
     private let presenter: IDetailPresenter
     
     weak var view: IDetailViewController?
-    private let character: CharacterResponse
+    private let character: BOCharacter
     
     // MARK: - Initialization
     
     init(
         presenter: IDetailPresenter,
-        character: CharacterResponse
+        character: BOCharacter
     ) {
         self.presenter = presenter
         self.character = character

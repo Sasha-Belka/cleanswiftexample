@@ -8,17 +8,17 @@
 import Foundation
 
 protocol IDetailPresenter {
-    func makeModel(with character: CharacterResponse) -> DetailModel
+    func makeModel(with character: BOCharacter) -> DetailModel
 }
 
 final class DetailPresenter: IDetailPresenter {
     
     // MARK: IDetailPresenter
     
-    func makeModel(with character: CharacterResponse) -> DetailModel {
+    func makeModel(with character: BOCharacter) -> DetailModel {
         .init(
-            avatarUrl: character.image,
-            name: character.name
+            avatarUrl: character.avatarUrl ?? "",
+            name: character.name ?? ""
         )
     }
 }

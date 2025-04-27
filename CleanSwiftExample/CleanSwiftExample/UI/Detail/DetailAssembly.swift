@@ -9,7 +9,7 @@ import UIKit
 
 protocol IDetailAssembly {
     func assemble(
-        character: CharacterResponse
+        character: BOCharacter
     ) -> UIViewController
 }
 
@@ -24,7 +24,7 @@ final class DetailAssembly: IDetailAssembly {
     }
 
     func assemble(
-        character: CharacterResponse
+        character: BOCharacter
     ) -> UIViewController {
         let presenter: IDetailPresenter = DetailPresenter()
         let interactor: DetailInteractor = DetailInteractor(

@@ -23,13 +23,15 @@ final class MainAssembly: IMainAssembly {
 
     func assemble(
     ) -> UIViewController {
-        let presenter: IMainPresenter = MainPresenter()
-        let router: MainRouter = MainRouter()
         let rickAndMortyService: IRickAndMortyService = RickAndMortyService()
+        let coreDataService: ICoreDataService = CoreDataService()
+        let presenter: IMainPresenter = MainPresenter(coreDataService: coreDataService)
+        let router: MainRouter = MainRouter()
         let interactor: MainInteractor = MainInteractor(
             presenter: presenter,
             router: router,
-            rickAndMortyService: rickAndMortyService
+            rickAndMortyService: rickAndMortyService,
+            coreDataService: coreDataService
         )
         let view: MainViewController = MainViewController(
             interactor: interactor
