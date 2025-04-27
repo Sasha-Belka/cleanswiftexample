@@ -44,6 +44,7 @@ final class CharacterTableViewCell: UITableViewCell, BaseTableViewCell {
 
     private func setup() {
         backgroundColor = .clear
+        selectionStyle = .none
         setupContainerView()
         setupAvatar()
         setupTitleLabel()
